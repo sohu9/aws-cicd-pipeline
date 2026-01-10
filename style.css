@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #fff; overflow-x: hidden; }
+
+.navbar { background: rgba(0,20,40,.95); backdrop-filter: blur(10px); padding: 1rem 0; position: fixed; width: 100%; z-index: 1000; }
+.nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 2rem; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+.nav-menu { display: flex; list-style: none; gap: 2rem; }
+.nav-menu a { color: #fff; text-decoration: none; transition: color .3s; }
+.nav-menu a:hover { color: #00d4ff; }
+
+.hero { height: 100vh; background: linear-gradient(135deg, #0c0c2f 0%, #1a1a4e 50%, #2d2d7a 100%); display: flex; align-items: center; justify-content: center; text-align: center; }
+.hero-content { max-width: 800px; padding: 0 2rem; }
+.hero-title { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: 1rem; background: linear-gradient(45deg, #00d4ff, #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero-subtitle { font-size: clamp(1.5rem, 4vw, 2.5rem); margin-bottom: 1rem; opacity: .9; }
+.hero-desc { font-size: 1.3rem; margin-bottom: 2rem; opacity: .8; }
+.hero-stats { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; font-size: 1.1rem; }
+
+.pipeline { padding: 100px 0; background: rgba(255,255,255,.05); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; text-align: center; }
+.pipeline h2 { font-size: 3rem; margin-bottom: 4rem; }
+.stages { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+.stage { background: linear-gradient(145deg, rgba(0,212,255,.2), rgba(0,0,255,.1)); backdrop-filter: blur(10px); padding: 2rem 1.5rem; border-radius: 20px; min-width: 150px; box-shadow: 0 20px 40px rgba(0,0,0,.3); transition: all .3s ease; border: 1px solid rgba(0,212,255,.3); }
+.stage:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(0,212,255,.4); }
+.stage i { font-size: 3rem; margin-bottom: 1rem; display: block; }
+.stage.success i { color: #00ff88; }
+.stage.success { border-color: #00ff88; background: linear-gradient(145deg, rgba(0,255,136,.2), rgba(0,255,136,.1)); }
+
+@media (max-width: 768px) {
+    .nav-menu { flex-direction: column; gap: 1rem; }
+    .hero-stats { flex-direction: column; gap: 1rem; align-items: center; }
+    .stages { flex-direction: column; align-items: center; }
+}

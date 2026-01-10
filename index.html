@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momin's AWS CI/CD Pipeline</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="logo">Momin Shoaib</span>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#pipeline">Pipeline</a></li>
+                <li><a href="#ec2">EC2 Live</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">AWS CI/CD Pipeline</h1>
+            <h2 class="hero-subtitle">End-to-End DevOps Demo</h2>
+            <p class="hero-desc">GitHub → CodePipeline → CodeBuild → CodeDeploy → EC2<br>Auto-deployed via AWS Native Services</p>
+            <div class="hero-stats">
+                <span><strong>Status:</strong> 🚀 LIVE</span>
+                <span><strong>Pipeline:</strong> momin-github-connection</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="pipeline" class="pipeline">
+        <div class="container">
+            <h2>Pipeline Stages</h2>
+            <div class="stages">
+                <div class="stage success">
+                    <i class='bx bx-git-branch'></i>
+                    <span>Source</span>
+                </div>
+                <div class="stage success">
+                    <i class='bx bx-wrench'></i>
+                    <span>Build</span>
+                </div>
+                <div class="stage success">
+                    <i class='bx bx-upload'></i>
+                    <span>Deploy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
